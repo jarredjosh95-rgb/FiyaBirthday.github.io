@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2c103f">
+    <title>Happy Birthday, Fiya</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Personalize the name, letter, and reasons directly in this file. -->
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <header class="site-header" aria-label="Birthday navigation">
+      <a class="brand" href="#top" aria-label="Back to the top">For Fiya</a>
+      <nav class="nav-links" aria-label="Birthday sections">
+        <a href="#letter">Letter</a>
+        <a href="#reasons">Reasons</a>
+        <a href="#wish">Wish</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="float-layer" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">A little birthday universe</p>
+          <h1 id="hero-title">Happy Birthday, Fiya</h1>
+          <p class="hero-text">
+            Today gets to be about your smile, your heart, your softness, and every beautiful
+            thing you bring into my life.
+          </p>
+          <div class="hero-actions" aria-label="Birthday actions">
+            <button class="btn btn-primary" id="open-letter" type="button">
+              <span class="btn-icon icon-letter" aria-hidden="true"></span>
+              Open the letter
+            </button>
+            <button class="btn btn-secondary" id="start-celebration" type="button">
+              <span class="btn-icon icon-spark" aria-hidden="true"></span>
+              Celebrate
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Birthday dedication">
+        <div class="intro-copy">
+          <p class="section-kicker">Made with love</p>
+          <h2>For the girl who turns ordinary days into something worth remembering.</h2>
+        </div>
+        <p>
+          I hope this page feels like a tiny place where all the love, gratitude, and birthday
+          magic I have for you can sit together for a while.
+        </p>
+      </section>
+
+      <section class="letter-section" id="letter" aria-labelledby="letter-title">
+        <div class="section-heading">
+          <p class="section-kicker">Birthday letter</p>
+          <h2 id="letter-title">My favorite person, my favorite heart.</h2>
+        </div>
+        <article class="letter-panel">
+          <p>Dear Fiya,</p>
+          <p>
+            Happy birthday, my love. I hope this year brings you the kind of happiness that
+            stays with you quietly in the morning, finds you loudly in the middle of laughter,
+            and reminds you every night how deeply you are loved.
+          </p>
+          <p>
+            You are beautiful in ways that go beyond looks. You are the peace in a hard day,
+            the spark in a dull room, and the reason so many moments feel warmer than they used
+            to. I am grateful for your kindness, your strength, your playfulness, and the way
+            being close to you makes life feel more honest and alive.
+          </p>
+          <p>
+            On your birthday, I just want you to know this: you are cherished. You are chosen.
+            You are special to me in a way I will keep proving, in small ways and big ones.
+          </p>
+          <p class="signature">Forever proud to love you.</p>
+        </article>
+      </section>
+
+      <section class="reasons-section" id="reasons" aria-labelledby="reasons-title">
+        <div class="section-heading">
+          <p class="section-kicker">A few reasons</p>
+          <h2 id="reasons-title">Things about you I never want to take for granted.</h2>
+        </div>
+        <div class="reason-grid">
+          <article class="reason-card">
+            <span class="reason-number">01</span>
+            <h3>Your smile</h3>
+            <p>It changes the whole feeling of a room and somehow makes everything lighter.</p>
+          </article>
+          <article class="reason-card">
+            <span class="reason-number">02</span>
+            <h3>Your heart</h3>
+            <p>You care in a way that feels rare, real, and impossible not to admire.</p>
+          </article>
+          <article class="reason-card">
+            <span class="reason-number">03</span>
+            <h3>Your energy</h3>
+            <p>You bring color into places that forgot they could be bright.</p>
+          </article>
+          <article class="reason-card">
+            <span class="reason-number">04</span>
+            <h3>Your strength</h3>
+            <p>You keep showing up, growing, and becoming even more yourself.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wish-section" id="wish" aria-labelledby="wish-title">
+        <div class="wish-copy">
+          <p class="section-kicker">Birthday wish</p>
+          <h2 id="wish-title">May this year be gentle with you and generous to you.</h2>
+          <p>
+            May it bring soft mornings, brave decisions, answered prayers, better days, and
+            the kind of love that never makes you question your worth.
+          </p>
+        </div>
+
+        <div class="wish-stage" aria-label="Birthday candles">
+          <div class="cake" aria-hidden="true">
+            <div class="candles">
+              <span class="candle candle-one"><i></i></span>
+              <span class="candle candle-two"><i></i></span>
+              <span class="candle candle-three"><i></i></span>
+            </div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-base"></div>
+          </div>
+          <button class="btn btn-primary wish-button" id="make-wish" type="button">
+            <span class="btn-icon icon-candle" aria-hidden="true"></span>
+            Make a wish
+          </button>
+          <p class="wish-message" id="wish-message" aria-live="polite">
+            You deserve a year that loves you back.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made for Fiya, with all my love.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
